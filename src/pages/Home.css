@@ -1,0 +1,165 @@
+/* src/pages/Home.css */
+.home-container {
+  font-family: 'Arial', sans-serif;
+  background: #111;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* Hero Section */
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  overflow: hidden;
+}
+
+.hero-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  color: #fff;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+}
+
+.hero-text .brand {
+  color: #00a6ff;
+}
+
+/* Side Buttons */
+.side-buttons {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.side-buttons button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #00a6ff;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.side-buttons button:hover {
+  transform: scale(1.05);
+}
+
+/* Promo Section */
+.promo-section {
+  padding: 50px 20px;
+  text-align: center;
+  background: linear-gradient(120deg, #1b1b1b, #0f1720);
+}
+
+.promo-banner h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.promo-banner p {
+  font-size: 1.1rem;
+}
+
+/* Features Section */
+.features-section {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  background: #1b1b1b;
+  padding: 20px;
+  border-radius: 12px;
+  width: 220px;
+  text-align: center;
+  cursor: default; /* hand cursor removed */
+  transition: transform 0.3s ease;
+}
+
+.feature-card h3 {
+  margin-bottom: 10px;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Accessories Section */
+.accessories-section {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+
+.accessory-card {
+  background: #1b1b1b;
+  border-radius: 12px;
+  padding: 10px;
+  width: 180px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.accessory-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.6);
+}
+
+.accessory-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Footer */
+.footer {
+  background: #0f1720;
+  padding: 20px;
+  text-align: center;
+}
+
+.footer .social-links {
+  margin-bottom: 10px;
+}
+
+.footer .social-links a {
+  margin: 0 10px;
+  color: #fff;
+  font-size: 1.2rem;
+  transition: transform 0.2s ease;
+}
+
+.footer .social-links a:hover {
+  transform: scale(1.2);
+}
+
+.footer p {
+  font-size: 0.9rem;
+  color: #ccc;
+}
