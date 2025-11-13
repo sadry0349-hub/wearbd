@@ -99,7 +99,7 @@ function Home() {
             <i className="fab fa-instagram"></i>
           </a>
         </div>
-        <p>© 2025 WearBD. All Rights Reserved.</p>
+        <p>© 2025 WearBD. Designed & Developed by Shartaz.</p>
       </footer>
     </div>
   );
